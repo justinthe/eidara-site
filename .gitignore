@@ -1,0 +1,5 @@
+.recall/
+PLAN.md
+.claude/
+node_modules/
+*.log
